@@ -1,0 +1,19 @@
+{
+  "name": "claude-boris-workflow",
+  "description": "Claude Code marketplace for the Boris workflow: Memory Bank, 15 agents, 19 commands, and the boris-workflow methodology skill.",
+  "version": "2.0.0",
+  "owner": {
+    "name": "panicdna"
+  },
+  "plugins": [
+    {
+      "name": "boris-workflow",
+      "source": "./plugins/boris-workflow",
+      "description": "The Ultimate Claude Code Workflow as an installable plugin: Boris orchestrator + specialist agents, session/memory/CI/git/security commands, and the boris-workflow methodology skill.",
+      "version": "2.0.0",
+      "author": {
+        "name": "panicdna"
+      }
+    }
+  ]
+}

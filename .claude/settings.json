@@ -1,0 +1,5 @@
+{
+  "enabledPlugins": {
+    "boris-workflow@claude-boris-workflow": true
+  }
+}

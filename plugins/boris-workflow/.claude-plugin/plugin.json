@@ -1,0 +1,21 @@
+{
+  "name": "boris-workflow",
+  "displayName": "Claude Boris Workflow",
+  "version": "2.0.0",
+  "description": "The Ultimate Claude Code Workflow as a plugin: Boris master orchestrator, 15 specialist agents, 19 workflow commands, a persistent Memory Bank, and the boris-workflow methodology skill. Inspired by Boris Cherny's workflow.",
+  "author": {"name": "panicdna"},
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "workflow",
+    "orchestrator",
+    "memory-bank",
+    "agents",
+    "commands",
+    "planning",
+    "verification",
+    "security",
+    "ci"
+  ],
+  "hooks": "./hooks/hooks.json"
+}

@@ -1,0 +1,16 @@
+# Local Claude Code state (Memory Bank, audit logs, checkpoints) created in real projects
+.claude/memory/
+.claude/audit/
+.claude/checkpoints/
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
